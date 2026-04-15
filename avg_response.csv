@@ -1,0 +1,6 @@
+endpoint,avg_response_time
+/place_order,270.0
+/user_login,230.0
+/add_to_cart,198.75
+/homepage,140.0
+/view_products,120.0

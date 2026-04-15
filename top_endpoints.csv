@@ -1,0 +1,6 @@
+endpoint,count
+/place_order,5
+/homepage,5
+/add_to_cart,4
+/user_login,3
+/view_products,3
